@@ -1,0 +1,6 @@
+{
+  "name": "IronCore Fitness",
+  "description": "Premium Gym & Fitness Landing Page featuring bold visual design, interactive timetables, BMI calculator, custom stats cards, and modern pricing structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
